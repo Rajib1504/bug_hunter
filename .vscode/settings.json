@@ -1,0 +1,8 @@
+{
+  "editor.inlineSuggest.suppressSuggestions": false,
+  "editor.acceptSuggestionOnCommitCharacter": false,
+  "editor.inlineSuggest.edits.showLongDistanceHint": false,
+  "editor.inlineSuggest.experimental.emptyResponseInformation": false,
+  "editor.inlineSuggest.experimental.showOnSuggestConflict": "whenSuggestListIsIncomplete",
+  "editor.inlineSuggest.triggerCommandOnProviderChange": false
+}
